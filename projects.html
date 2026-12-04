@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Rafael Arias — real estate professional and aspiring web developer.">
+  <title>My Projects | Rafael Arias</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header><h1>My Projects</h1><p class="subtitle">Rafael Arias · Portfolio</p></header>
+  <nav aria-label="Main navigation"><a href="index.html">Home</a>
+<a href="about.html">About me</a>
+<a href="projects.html" aria-current="page">Projects</a>
+<a href="contact.html">Contact</a></nav>
+  <main><div class="page-intro"><p class="eyebrow">Selected work</p><h2>Web &amp; Software Development Projects</h2><p>A look at my progress in web and software development.</p></div>
+<section aria-labelledby="filter-heading">
+  <h2 id="filter-heading" class="filter-heading">Explore by Category</h2>
+  <div class="filter-controls" role="group" aria-label="Filter projects">
+    <button class="filter-button active" type="button" data-filter="all" aria-pressed="true">All Projects</button>
+    <button class="filter-button" type="button" data-filter="web" aria-pressed="false">Web Development</button>
+    <button class="filter-button" type="button" data-filter="software" aria-pressed="false">Software Development</button>
+  </div>
+  <p id="filter-status" class="filter-status" role="status" aria-live="polite">Showing all 2 projects.</p>
+  <div class="content-grid two-column" id="project-list">
+    <article class="content-card project-card" data-category="web"><p class="eyebrow">Web Development</p><h2>Project 1: Portfolio Website</h2><p>A personal portfolio website built using HTML, CSS, and JavaScript. It includes an About me page, a Projects page, and a Contact page.</p></article>
+    <article class="content-card project-card" data-category="software"><p class="eyebrow">Software Development</p><h2>Project 2: WeeklyPay App</h2><p>Planning and developing a personal productivity application built in python as a programming portfolio project. </p></article>
+  </div>
+</section></main>
+  <footer>
+    <h3>Rafael Arias</h3>
+    <p>Web Developer in Progress | Real Estate Agent</p>
+    <div class="footer-links"><a href="index.html">Home</a>
+<a href="about.html">About me</a>
+<a href="projects.html" aria-current="page">Projects</a>
+<a href="contact.html">Contact</a></div>
+    <p class="copyright">&copy; 2026 Rafael Arias. All rights reserved.</p>
+  </footer>
+  <script src="script.js" defer></script>
+</body>
+</html>
